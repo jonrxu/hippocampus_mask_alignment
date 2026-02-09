@@ -1,0 +1,17 @@
+# Core environment for VALIS-based alignment/warping scripts in this repo.
+# Recommended create/activate env first:
+#   conda create -n valis python=3.10
+#   conda activate valis
+# On macOS/Linux, install OpenSlide native libs + python binding via conda-forge:
+#   conda install -c conda-forge openslide openslide-python
+# Then install pip packages:
+#   pip install -r requirements.txt
+
+valis-wsi==1.2.0
+zarr==2.18.3
+numcodecs==0.13.1
+numpy==1.26.4
+opencv-python==4.9.0
+Pillow==12.1.0
+torch==2.10.0
+packaging==26.0
